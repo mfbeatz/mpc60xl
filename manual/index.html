@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MPC60XL Manual</title>
+<meta name="description" content="MPC60XL: a free OS mod for the Akai MPC60. Grid edit, Explode tracks, pad offset, pitch bend, S950 filter, chop, Perform page and more.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="logo" href="../">MPC60<b>XL</b></a><nav><a href="../#features">Features</a><a href="../manual/" aria-current=page>Manual</a><a href="../cheat/">Cheat sheet</a><a href="../#install">Install</a><a href="../#studio">Studio</a><a href="../#support">Support</a></nav></div></header>
+<section class="band"><div class="wrap">
+<h1>Manual</h1>
+<p class="lead">Every MPC60XL feature: where to find it, every key, and what to watch for. Short on time? Use the <a href="../cheat/">cheat sheet</a>.</p>
+<nav class="toc" aria-label="Features"><a href="#perform">Perform page</a><a href="#next">Queue the next sequence</a><a href="#mutegroups">Mute groups</a><a href="#polysynth">Poly SYNTH</a><a href="#ctlgroups">Control groups</a><a href="#padassign">Pad Assign</a><a href="#wave">Wave view</a><a href="#trim">Trim start and end</a><a href="#lazy">Lazy chop</a><a href="#chopgroup">Chop tails and groups</a><a href="#tune">Extended tuning</a><a href="#filter">S950-style filter</a><a href="#stretch">Stretch and pitch</a><a href="#diskpreview">Disk preview</a><a href="#transient">Transient chop</a><a href="#zoom">Wave zoom</a><a href="#zero">Zero-crossing snap</a><a href="#stop">Double STOP</a><a href="#compress">Compress (sample rate and bits)</a><a href="#space">Spatializer</a><a href="#grid">Grid edit</a><a href="#explode">Explode tracks</a><a href="#mix">Mix</a><a href="#emphasis">Emphasis</a><a href="#offset">Pad offset</a><a href="#bend">Pitch bend</a><a href="#playstart">PLAY START while playing</a><a href="#merge">Merge tracks</a><a href="#saveall">Save and load everything</a><a href="#padcurve">Pad Curve and HELP page</a></nav>
+<div style="height:24px"></div><section class="sec" id="perform">
+  <div>
+    <h3>Perform page</h3>
+    <span class="where">Play/Record, F2</span>
+    <p>On the main Play/Record screen, F2 (normally Solo) opens the page. Tracks 1 to 16 are laid out like the pads, so pad 1 is track 1. A track that is off is shown inverse. The top line shows the sequence, bar and beat as it plays. While the page is up, the pads don&#x27;t play sounds and aren&#x27;t recorded.</p>
+    <table class="keys"><tbody><tr><td>F1 Mute</td><td>Hit pad n to switch track n off or on. The default.</td></tr><tr><td>F2 Solo</td><td>Hit pad n to hear only track n. The same pad again brings back the tracks you had on; another pad moves the solo.</td></tr><tr><td>F3 All on</td><td>Every track on.</td></tr><tr><td>F4 Back</td><td>Back to the main screen. MAIN SCREEN does the same.</td></tr><tr><td>PLAY, PLAY START, STOP</td><td>Start and stop the sequence; the page stays up.</td></tr><tr><td>Mode keys</td><td>DISK, SOUNDS, DRUM MIX and the rest close the page and open that mode.</td></tr></tbody></table>
+    <ul><li>A track switched off here reads On:NO on the main screen; F1 Tk on/off switches it back on.</li><li>A MIDI note coming in while the page is up switches the last pad&#x27;s track.</li></ul>
+  </div>
+  <div class="shots"><figure><div class="bezel"><img src="../screens/r-perform.png" width="960" height="256" alt="MPC60 screen: The Perform page" loading="lazy"></div><figcaption>The Perform page</figcaption></figure><figure><div class="bezel"><img src="../screens/perform-mute.png" width="960" height="256" alt="MPC60 screen: Tracks 02 and 03 off" loading="lazy"></div><figcaption>Tracks 02 and 03 off</figcaption></figure></div>
+</section>
+<section class="sec" id="next">
+  <div>
+    <h3>Queue the next sequence</h3>
+    <span class="where">Perform page, data wheel while playing</span>
+    <p>While a sequence plays on the Perform page, the wheel or + and − pick any sequence as the next one, skipping unused ones. The top line shows Next:nn. It starts when the playing one ends.</p>
+    <table class="keys"><tbody><tr><td>Wheel, + −</td><td>Pick the next sequence.</td></tr><tr><td>Back to the playing one</td><td>Cancels the queued sequence.</td></tr></tbody></table>
+    <ul><li>In Record Ready the wheel does nothing and the top line shows (RecReady).</li></ul>
+  </div>
+  <div class="shots"><figure><div class="bezel"><img src="../screens/r-main.png" width="960" height="256" alt="MPC60 screen: The main screen, Play/Record" loading="lazy"></div><figcaption>The main screen, Play/Record</figcaption></figure></div>
+</section>
+<section class="sec" id="mutegroups">
+  <div>
+    <h3>Mute groups</h3>
+    <span class="where">SOUNDS, 2, MutGrp:</span>
+    <p>On SOUNDS, 2 the two Cutoff fields on the right are now MutGrp: and CtlGrp:. Hit a pad to pick it, move the cursor to MutGrp: and turn the wheel: it steps OFF, MG1 to MG4, then the usual cutoff notes. Give two or more pads the same group. It works when you hit the pads and when a sequence plays them.</p>
+    <table class="keys"><tbody><tr><td>Pad</td><td>Pick the pad to set.</td></tr><tr><td>Cursor to MutGrp:, wheel</td><td>OFF, MG1 to MG4, then cutoff notes.</td></tr></tbody></table>
+    <ul><li>Groups are saved in the program, where 3.15 keeps the cutoff notes. Plain 3.15 reads them as Cutoff:--/OFF and plays the program as normal.</li></ul>
+  </div>
+  <div class="shots"><figure><div class="bezel"><img src="../screens/env-groups.png" width="960" height="256" alt="MPC60 screen: A01 in mute group MG1" loading="lazy"></div><figcaption>A01 in mute group MG1</figcaption></figure></div>
+</section>
+<section class="sec" id="polysynth">
+  <div>
+    <h3>Poly SYNTH</h3>
+    <span class="where">SOUNDS, 2, Poly:</span>
+    <p>Poly now steps POLY, MONO, NOTE OFF, SYNTH. A new press cuts the last note, and letting a pad go only stops the sound once no other pad of it is held, so you can roll from pad to pad. Recording keeps every note as you played it.</p>
+    <table class="keys"><tbody><tr><td>Cursor to Poly:, wheel</td><td>POLY, MONO, NOTE OFF, SYNTH.</td></tr></tbody></table>
+    <ul><li>Plain 3.15 plays a SYNTH program as POLY.</li></ul>
+  </div>
+  <div class="shots"><figure><div class="bezel"><img src="../screens/poly-synth.png" width="960" height="256" alt="MPC60 screen: Poly:SYNTH" loading="lazy"></div><figcaption>Poly:SYNTH</figcaption></figure></div>
+</section>
+<section class="sec" id="ctlgroups">
+  <div>
+    <h3>Control groups</h3>
+    <span class="where">SOUNDS, 0 (Groups)</span>
+    <p>Pads whose CtlGrp: is CG1 to CG4 take that group&#x27;s Tune, Level and Decay offsets at their next hit, played by hand or from a sequence. The values are saved with the program. The Sounds menu has a new 0.Groups under 4.Copy, initialize.</p>
+    <table class="keys"><tbody><tr><td>Cursor keys</td><td>Move between groups and rows. The value under the cursor is inverse.</td></tr><tr><td>Wheel, + −</td><td>Change the value by one.</td></tr><tr><td>0–9</td><td>Type a value; press − straight after to make it negative. ENTER moves down a row.</td></tr><tr><td>Pads</td><td>Play as normal; the bottom line shows the note&#x27;s sound and groups.</td></tr><tr><td>PLAY, STOP</td><td>Start and stop the sequence so you can tweak while it plays.</td></tr><tr><td>F4 Back</td><td>Back to the Sounds menu.</td></tr></tbody></table>
+    <ul><li>Tune −120 to +120, Level −100 to +100 % (up to full volume), Decay −100 to +100.</li></ul>
+  </div>
+  <div class="shots"><figure><div class="bezel"><img src="../screens/r-groups.png" width="960" height="256" alt="MPC60 screen: Control groups CG1 to CG4" loading="lazy"></div><figcaption>Control groups CG1 to CG4</figcaption></figure></div>
+</section>
+<section class="sec" id="padassign">
+  <div>
+    <h3>Pad Assign</h3>
+    <span class="where">SOUNDS, 1, F2</span>
+    <p>Each pad shows the first six letters of its sound, and ____ is a pad with no sound. The picked pad is inverse; the second line has its full name and note. It changes the same thing as the Sound field on SOUNDS, 1, so sequences play the new sound too.</p>
+    <table class="keys"><tbody><tr><td>Pads</td><td>Play as normal, and pick that pad.</td></tr><tr><td>Cursor keys</td><td>Move around the 16 pads.</td></tr><tr><td>Wheel, + −</td><td>Step the picked pad through the sounds in memory, in name order.</td></tr><tr><td>BANK</td><td>Banks A to D.</td></tr><tr><td>F1 Play</td><td>Play the picked pad.</td></tr><tr><td>F2 Levels</td><td>Each pad&#x27;s Drum Mix level, 0–100. F2 again goes back to names.</td></tr><tr><td>F3 Swap</td><td>Hit two pads to swap them with all their settings. Sequences sound exactly as before.</td></tr><tr><td>F4 Back</td><td>Back to Select Program, on the pad you picked.</td></tr></tbody></table>
+    
+  </div>
+  <div class="shots"><figure><div class="bezel"><img src="../screens/r-padassign.png" width="960" height="256" alt="MPC60 screen: The bank&#x27;s sounds, A01 picked" loading="lazy"></div><figcaption>The bank&#x27;s sounds, A01 picked</figcaption></figure><figure><div class="bezel"><img src="../screens/r-padlevels.png" width="960" height="256" alt="MPC60 screen: F2 Levels" loading="lazy"></div><figcaption>F2 Levels</figcaption></figure></div>
+</section>
+<section class="sec" id="wave">
+  <div>
+    <h3>Wave view</h3>
+    <span class="where">SOUNDS, 6, HELP</span>
+    <p>HELP on Edit Sound opens the wave of the sound shown. The top line has the sound&#x27;s name and the first pad that plays it. Soft st and Soft end show as lines; the part outside them is dotted.</p>
+    <table class="keys"><tbody><tr><td>Pads</td><td>Play as normal and show that pad&#x27;s sound.</td></tr><tr><td>F1 Play</td><td>Play the sound.</td></tr><tr><td>F2 Zoom</td><td>Zoom in (see Wave zoom).</td></tr><tr><td>F3 Chop</td><td>Open the chop menu: Lazy, Trans or Trim.</td></tr><tr><td>F4 Back</td><td>Back to Edit Sound.</td></tr><tr><td>PLAY, STOP</td><td>Start and stop the sequence; the page stays up.</td></tr></tbody></table>
+    <ul><li>The wave is read only while nothing plays, so playing sounds are never disturbed. With long sounds or a busy sequence it can take a moment to fill in.</li></ul>
+  </div>
+  <div class="shots"><figure><div class="bezel"><img src="../screens/r-wave.png" width="960" height="256" alt="MPC60 screen: A hi-hat, the whole sound" loading="lazy"></div><figcaption>A hi-hat, the whole sound</figcaption></figure></div>
+</section>
+<section class="sec" id="trim">
+  <div>
+    <h3>Trim start and end</h3>
+    <span class="where">Wave view, &lt; &gt; and wheel</span>
+    <p>Soft st and Soft end are the same settings as on Edit Sound. Change them here and the sound plays trimmed from the next hit. They&#x27;re saved when you save the sound.</p>
+    <table class="keys"><tbody><tr><td>&lt; &gt;</td><td>Pick Soft st or Soft end. The one you move is inverse, and a solid line on the wave.</td></tr><tr><td>Wheel, + −</td><td>Move it, one screen dot per click.</td></tr><tr><td>. (period)</td><td>Pick one digit, left to right; the wheel moves that place.</td></tr><tr><td>0–9</td><td>Type its time as sss.mmm.rr (seconds, milliseconds, samples). ENTER finishes.</td></tr></tbody></table>
+    
+  </div>
+  <div class="shots"><figure><div class="bezel"><img src="../screens/r-wave.png" width="960" height="256" alt="MPC60 screen: Soft st and Soft end under the wave" loading="lazy"></div><figcaption>Soft st and Soft end under the wave</figcaption></figure></div>
+</section>
+<section class="sec" id="lazy">
+  <div>
+    <h3>Lazy chop</h3>
+    <span class="where">Wave view, F3 Chop, F1 Lazy</span>
+    <p>Hit a pad: the sound plays from Soft st and that pad gets the first part. While it plays, tap other pads; each tap ends the part before and starts the next, on the pad you tapped. The take ends at Soft end, or on any key that isn&#x27;t a pad.</p>
+    <table class="keys"><tbody><tr><td>&lt; &gt;</td><td>Pick Ofs:, Tail: or Group: on the bottom line.</td></tr><tr><td>Wheel, + −</td><td>Set the one picked.</td></tr><tr><td>F1 Do it</td><td>Each part becomes a new sound, named -01, -02…, on the pad that took it.</td></tr><tr><td>F2 Clear</td><td>Throw the take away and start again.</td></tr><tr><td>F3 Trim</td><td>Back to Soft st and Soft end.</td></tr></tbody></table>
+    <ul><li>Ofs: moves every cut but the first earlier, 0 to 99 ms, to make up for the pads&#x27; reaction time. Set it by ear.</li><li>Use a first pad with Tune at 0, or the cuts land in the wrong place.</li></ul>
+  </div>
+  <div class="shots"><figure><div class="bezel"><img src="../screens/r-chop.png" width="960" height="256" alt="MPC60 screen: The chop menu" loading="lazy"></div><figcaption>The chop menu</figcaption></figure><figure><div class="bezel"><img src="../screens/lazy.png" width="960" height="256" alt="MPC60 screen: Ready for a take" loading="lazy"></div><figcaption>Ready for a take</figcaption></figure><figure><div class="bezel"><img src="../screens/lazy-offset.png" width="960" height="256" alt="MPC60 screen: A finished take" loading="lazy"></div><figcaption>A finished take</figcaption></figure></div>
+</section>
+<section class="sec" id="chopgroup">
+  <div>
+    <h3>Chop tails and groups</h3>
+    <span class="where">At Do it, Tail: and Group:</span>
+    <p>Each new sound keeps up to 250 ms of the sound after its zone, so a slice rings on instead of stopping dead. Group: puts every new pad in MG1 to MG4 and sets it to MONO, so the chops cut each other off.</p>
+    <table class="keys"><tbody><tr><td>Wheel on Tail:</td><td>0 to 250 ms, in 5 ms steps.</td></tr><tr><td>Wheel on Group:</td><td>OFF or MG1 to MG4. Starts on the first unused group.</td></tr></tbody></table>
+    <ul><li>With Group: OFF the pads keep the MutGrp and Poly they had.</li></ul>
+  </div>
+  <div class="shots"><figure><div class="bezel"><img src="../screens/chop-done.png" width="960" height="256" alt="MPC60 screen: A new slice on its pad" loading="lazy"></div><figcaption>A new slice on its pad</figcaption></figure></div>
+</section>
+<section class="sec" id="tune">
+  <div>
+    <h3>Extended tuning</h3>
+    <span class="where">SOUNDS, 2, Tune:</span>
+    <p>The Tune field on SOUNDS, 2 reaches four times further down than stock 3.15. Use it to drop kicks, toms and breaks far below their original pitch.</p>
+    <table class="keys"><tbody><tr><td>Cursor to Tune:, wheel or digits</td><td>−480 to +240.</td></tr></tbody></table>
+    <ul><li>Programs tuned past ±120 play at the stock limit on plain 3.15.</li></ul>
+  </div>
+  <div class="shots"><figure><div class="bezel"><img src="../screens/r-sounds2.png" width="960" height="256" alt="MPC60 screen: SOUNDS, 2 with Tune, Bend and Rate" loading="lazy"></div><figcaption>SOUNDS, 2 with Tune, Bend and Rate</figcaption></figure></div>
+</section>
+<section class="sec" id="filter">
+  <div>
+    <h3>S950-style filter</h3>
+    <span class="where">SOUNDS, 2, F2 Filter</span>
+    <p>Filters the pad&#x27;s sound with the character of an Akai S950: a low-pass with resonance, its own envelope and an LFO on the cutoff. Result: COPY makes a new sound and keeps the original; REPLACE overwrites it. Hear plays the result before you commit.</p>
+    <table class="keys"><tbody><tr><td>Cursor, wheel</td><td>Type, Cutoff, Reso, Slope (12/24 dB), Env, Attack, Decay, Sust, LFO, Rate, Depth, Delay, Result.</td></tr><tr><td>F1 Do it</td><td>Print the filter onto the sound.</td></tr><tr><td>F2 Hear</td><td>Play the result without changing anything.</td></tr><tr><td>F4 Back</td><td>Back to SOUNDS, 2.</td></tr></tbody></table>
+    
+  </div>
+  <div class="shots"><figure><div class="bezel"><img src="../screens/r-filter.png" width="960" height="256" alt="MPC60 screen: The filter page" loading="lazy"></div><figcaption>The filter page</figcaption></figure></div>
+</section>
+<section class="sec" id="stretch">
+  <div>
+    <h3>Stretch and pitch</h3>
+    <span class="where">SOUNDS, 2, F3 Stretch</span>
+    <p>Time-stretch a sound to a new length, by percent or synced to a number of bars, or change its pitch while it keeps its length. Mode and D-Time shape the grain; the result has the MPC60&#x27;s own character.</p>
+    <table class="keys"><tbody><tr><td>Cursor, wheel</td><td>Stretch %, D-Time, Mode, Sync, Bars, Type, Result.</td></tr><tr><td>F1 Do it / F2 Hear / F4 Back</td><td>As on the filter.</td></tr></tbody></table>
+    
+  </div>
+  <div class="shots"><figure><div class="bezel"><img src="../screens/r-stretch.png" width="960" height="256" alt="MPC60 screen: The stretch page" loading="lazy"></div><figcaption>The stretch page</figcaption></figure></div>
+</section>
+<section class="sec" id="diskpreview">
+  <div>
+    <h3>Disk preview</h3>
+    <span class="where">DISK, 7, then a pad</span>
+    <p>On the load page, the wheel picks a file; tap any pad to hear the selected sound straight from disk. Nothing is loaded until you press Load.</p>
+    <table class="keys"><tbody><tr><td>Wheel</td><td>Pick a file.</td></tr><tr><td>Any pad</td><td>Hear the selected sound from disk.</td></tr><tr><td>F1 Load</td><td>Load the file.</td></tr></tbody></table>
+    <ul><li>Turning the wheel alone plays nothing: tap a pad.</li><li>Works with a ZuluSCSI or SCSI2SD on the SCSI port, and with floppies.</li></ul>
+  </div>
+  <div class="shots"><figure><div class="bezel"><img src="../screens/r-preview.png" width="960" height="256" alt="MPC60 screen: BD_LXNN.SND, heard before loading" loading="lazy"></div><figcaption>BD_LXNN.SND, heard before loading</figcaption></figure></div>
+</section>
+<section class="sec" id="transient">
+  <div>
+    <h3>Transient chop</h3>
+    <span class="where">Wave view, F3 Chop, F2 Trans</span>
+    <p>The MPC60 finds the hits in the sound between Soft st and Soft end and places a cut on each. Each slice keeps 20 ms before its hit and up to 250 ms after, less if memory is short.</p>
+    <table class="keys"><tbody><tr><td>Wheel on Sens:</td><td>More or fewer zones.</td></tr><tr><td>F1 Do it, then a pad</td><td>Each zone becomes a sound, on that pad and the ones after it.</td></tr><tr><td>F2 Lazy</td><td>Lazy chop instead.</td></tr><tr><td>F3 Trim</td><td>Back to Soft st and Soft end.</td></tr></tbody></table>
+    <ul><li>Equal chop has been removed: lazy and transient chop cover it.</li></ul>
+  </div>
+  <div class="shots"><figure><div class="bezel"><img src="../screens/r-trans.png" width="960" height="256" alt="MPC60 screen: Transient chop, sensitivity and zones" loading="lazy"></div><figcaption>Transient chop, sensitivity and zones</figcaption></figure></div>
+</section>
+<section class="sec" id="zoom">
+  <div>
+    <h3>Wave zoom</h3>
+    <span class="where">Wave view, F2 Zoom, then + −</span>
+    <p>F2 turns zoom on. + and − zoom in and out around the point you are moving, and the wheel moves the point. The view goes back to ×1 when you change sound.</p>
+    <table class="keys"><tbody><tr><td>F2</td><td>Zoom on.</td></tr><tr><td>+ −</td><td>×1 to ×64.</td></tr><tr><td>Wheel</td><td>Move the point.</td></tr></tbody></table>
+    
+  </div>
+  <div class="shots"><figure><div class="bezel"><img src="../screens/r-zoom.png" width="960" height="256" alt="MPC60 screen: Zoom x2 on Soft st" loading="lazy"></div><figcaption>Zoom x2 on Soft st</figcaption></figure></div>
+</section>
+<section class="sec" id="zero">
+  <div>
+    <h3>Zero-crossing snap</h3>
+    <span class="where">Wave view, wheel</span>
+    <p>The wheel moves Soft st and Soft end from zero crossing to zero crossing. Numbers you type are kept exactly as typed.</p>
+    <table class="keys"><tbody><tr><td>Wheel</td><td>Next or previous zero crossing.</td></tr><tr><td>0–9</td><td>An exact time, not snapped.</td></tr></tbody></table>
+    
+  </div>
+  <div class="shots"><figure><div class="bezel"><img src="../screens/r-wave.png" width="960" height="256" alt="MPC60 screen: Soft st on a zero crossing" loading="lazy"></div><figcaption>Soft st on a zero crossing</figcaption></figure></div>
+</section>
+<section class="sec" id="stop">
+  <div>
+    <h3>Double STOP</h3>
+    <span class="where">STOP twice</span>
+    <p>The first STOP stops the sequence as usual. The second cuts every sound still ringing, without a click.</p>
+    <table class="keys"><tbody><tr><td>STOP</td><td>Stop the sequence.</td></tr><tr><td>STOP again</td><td>Cut all sounds.</td></tr></tbody></table>
+    
+  </div>
+  <div class="shots"><figure><div class="bezel"><img src="../screens/r-main.png" width="960" height="256" alt="MPC60 screen: The main screen" loading="lazy"></div><figcaption>The main screen</figcaption></figure></div>
+</section>
+<section class="sec" id="compress">
+  <div>
+    <h3>Compress (sample rate and bits)</h3>
+    <span class="where">SOUNDS, 9, 3</span>
+    <p>Resamples the sound at a lower rate, up to 40.0 kHz and down to a few kHz, and reduces its bits from 12 to 1. The compressed sound plays higher; the pad&#x27;s Tune is left alone so you can tune it back down for more aliasing, as on the TX16W.</p>
+    <table class="keys"><tbody><tr><td>Pad</td><td>Pick the sound to compress.</td></tr><tr><td>Wheel, + −, digits</td><td>Rate (e.g. 27 or 27.5 kHz), Bits, Tune, Result.</td></tr><tr><td>F1 Do it</td><td>Make the new sound (COPY) or replace it (REPLACE).</td></tr><tr><td>F2 Hear</td><td>Hear the result.</td></tr><tr><td>F4 Back</td><td>Back.</td></tr></tbody></table>
+    <ul><li>A lower rate saves sample memory on long breaks; fewer bits change the sound but not the memory used.</li></ul>
+  </div>
+  <div class="shots"><figure><div class="bezel"><img src="../screens/r-compress.png" width="960" height="256" alt="MPC60 screen: 27 kHz, 12 bits" loading="lazy"></div><figcaption>27 kHz, 12 bits</figcaption></figure></div>
+</section>
+<section class="sec" id="space">
+  <div>
+    <h3>Spatializer</h3>
+    <span class="where">SOUNDS, 2, F4 Space</span>
+    <p>TIME delays one side by 1 to 40 ms; PITCH detunes one side by 1 to 50 cents. Works on mono sounds; a stereo sound is refused.</p>
+    <table class="keys"><tbody><tr><td>Cursor, wheel</td><td>Type (TIME or PITCH), Amount, Result.</td></tr><tr><td>F1 Do it / F2 Hear / F4 Back</td><td>As on the filter.</td></tr></tbody></table>
+    <ul><li>The stereo result takes twice the memory.</li></ul>
+  </div>
+  <div class="shots"><figure><div class="bezel"><img src="../screens/r-space.png" width="960" height="256" alt="MPC60 screen: TIME, 15 ms" loading="lazy"></div><figcaption>TIME, 15 ms</figcaption></figure></div>
+</section>
+<section class="sec" id="grid">
+  <div>
+    <h3>Grid edit</h3>
+    <span class="where">STEP EDIT, HELP</span>
+    <p>Each row is a pad, each column a step. Move the cursor with the arrows (they cross into the next bar on their own) and hit a pad to place a note at full level (127). The same pad on the same step erases it. Each pad&#x27;s notes go to its own track. The line glides across as the sequence plays, and the cursor lands where you press STOP.</p>
+    <table class="keys"><tbody><tr><td>Arrows</td><td>Move between steps and pads, across bars.</td></tr><tr><td>Pad</td><td>Add a note on the cursor step at full level; again to erase.</td></tr><tr><td>1 2 3 4 5</td><td>Pick the field on the top line: V (velocity), T (tune), D (decay), S (shift, ±96 ticks), Sw (swing).</td></tr><tr><td>Wheel, slider</td><td>Set the field. The slider is fastest, even while playing.</td></tr><tr><td>Cursor on a pad name + 1–5</td><td>Edit the whole track at once.</td></tr><tr><td>F1 Res</td><td>1/4, 1/8, 1/16, 1/32 and triplets 1/8T, 1/16T.</td></tr><tr><td>F2 Select</td><td>Select a block, a row or a column, then edit it with 1–5.</td></tr><tr><td>F3 Quantize</td><td>Quantize to the resolution, with a strength. Do it or Cancel.</td></tr><tr><td>F4 Close</td><td>Back to Step Edit.</td></tr><tr><td>. (period)</td><td>Zoom.</td></tr><tr><td>&lt; &gt;</td><td>Previous or next bar.</td></tr><tr><td>&lt;&lt; &gt;&gt;</td><td>Start or end of the sequence.</td></tr><tr><td>TIMING CORRECT, ERASE</td><td>Open their pages straight from the grid.</td></tr></tbody></table>
+    <ul><li>While playing: velocity, tune, decay, and adding or erasing notes with the pads work live. Shift and swing are done with the sequence stopped.</li><li>The sequencer&#x27;s timing comes first: nothing on this page changes how sequences play.</li></ul>
+  </div>
+  <div class="shots"><figure><div class="bezel"><img src="../screens/r-grid.png" width="960" height="256" alt="MPC60 screen: A beat in the grid" loading="lazy"></div><figcaption>A beat in the grid</figcaption></figure><figure><div class="bezel"><img src="../screens/r-gridplay.png" width="960" height="256" alt="MPC60 screen: Playing: the line glides across" loading="lazy"></div><figcaption>Playing: the line glides across</figcaption></figure><figure><div class="bezel"><img src="../screens/r-gridselect.png" width="960" height="256" alt="MPC60 screen: A block selected" loading="lazy"></div><figcaption>A block selected</figcaption></figure><figure><div class="bezel"><img src="../screens/r-gridquant.png" width="960" height="256" alt="MPC60 screen: Quantize with strength" loading="lazy"></div><figcaption>Quantize with strength</figcaption></figure></div>
+</section>
+<section class="sec" id="explode">
+  <div>
+    <h3>Explode tracks</h3>
+    <span class="where">SEQ EDIT, 0</span>
+    <p>Notes are moved, not copied: each pad used goes to the track of its number (A01 to track 1, A02 to track 2…), or to a free track if that one is MIDI. Each new track is named after its pad&#x27;s sound. MIDI tracks for your external gear are never touched.</p>
+    <table class="keys"><tbody><tr><td>SEQ EDIT, 0</td><td>Open Explode.</td></tr><tr><td>F1 Do it</td><td>Explode the sequence.</td></tr><tr><td>F2 Merge</td><td>Open Merge Tracks.</td></tr></tbody></table>
+    <ul><li>Keep your MIDI tracks after the pad tracks.</li></ul>
+  </div>
+  <div class="shots"><figure><div class="bezel"><img src="../screens/r-edit.png" width="960" height="256" alt="MPC60 screen: 0.Explode in the Edit menu" loading="lazy"></div><figcaption>0.Explode in the Edit menu</figcaption></figure><figure><div class="bezel"><img src="../screens/r-explode.png" width="960" height="256" alt="MPC60 screen: The Explode page" loading="lazy"></div><figcaption>The Explode page</figcaption></figure></div>
+</section>
+<section class="sec" id="mix">
+  <div>
+    <h3>Mix</h3>
+    <span class="where">SOUNDS, 9, 4</span>
+    <p>Pick sound A with a pad, and sound B on With: (a pad picks it there). Level A and Level B set each sound before the mix, Offset delays B in milliseconds, Tune B: RAW uses B as stored, PAD at its pad&#x27;s tuning. The result is mono.</p>
+    <table class="keys"><tbody><tr><td>Pads, cursor, wheel</td><td>A, With (B), Levels, Offset, Tune B, Result.</td></tr><tr><td>F1 Do it / F2 Hear / F4 Back</td><td>As on the filter.</td></tr></tbody></table>
+    
+  </div>
+  <div class="shots"><figure><div class="bezel"><img src="../screens/r-mix.png" width="960" height="256" alt="MPC60 screen: The mix page" loading="lazy"></div><figcaption>The mix page</figcaption></figure></div>
+</section>
+<section class="sec" id="emphasis">
+  <div>
+    <h3>Emphasis</h3>
+    <span class="where">SOUNDS, 9, 5</span>
+    <p>EMPH+ adds the TX16W&#x27;s pre-emphasis: a brighter, crisper sound. EMPH− undoes EMPH+. The result is a copy or replaces the sound.</p>
+    <table class="keys"><tbody><tr><td>Pad</td><td>Pick the sound.</td></tr><tr><td>Wheel on Type:</td><td>EMPH+ or EMPH−.</td></tr><tr><td>Result:</td><td>COPY or REPLACE.</td></tr><tr><td>F1 Do it / F2 Hear / F4 Back</td><td>As on the filter.</td></tr></tbody></table>
+    
+  </div>
+  <div class="shots"><figure><div class="bezel"><img src="../screens/r-emphasis.png" width="960" height="256" alt="MPC60 screen: EMPH+ (brighter)" loading="lazy"></div><figcaption>EMPH+ (brighter)</figcaption></figure></div>
+</section>
+<section class="sec" id="offset">
+  <div>
+    <h3>Pad offset</h3>
+    <span class="where">SOUNDS, 1, Mode:SIMULT</span>
+    <p>On SOUNDS, 1, set Mode: to SIMULT. Each Also play note line picks a second sound for the pad, and the + ms field beside it sets how late it starts. Set it and hear it on the same page.</p>
+    <table class="keys"><tbody><tr><td>Cursor to Mode:, wheel</td><td>SIMULT.</td></tr><tr><td>Also play note:, wheel</td><td>The sound played with the pad.</td></tr><tr><td>+ ms, wheel</td><td>0 to 250 ms.</td></tr></tbody></table>
+    <ul><li>To play the second sound earlier, offset the first pad instead.</li></ul>
+  </div>
+  <div class="shots"><figure><div class="bezel"><img src="../screens/r-offset.png" width="960" height="256" alt="MPC60 screen: Two simultaneous notes, each with its delay" loading="lazy"></div><figcaption>Two simultaneous notes, each with its delay</figcaption></figure></div>
+</section>
+<section class="sec" id="bend">
+  <div>
+    <h3>Pitch bend</h3>
+    <span class="where">SOUNDS, 2, Bend: and Rate:</span>
+    <p>Bend: sets how far from its tune each hit starts, up or down; Rate: sets how fast it slides back. It plays live on every hit, so nothing is rendered and no memory is used.</p>
+    <table class="keys"><tbody><tr><td>Cursor to Bend:, wheel</td><td>Start offset.</td></tr><tr><td>Cursor to Rate:, wheel</td><td>Slide speed.</td></tr></tbody></table>
+    
+  </div>
+  <div class="shots"><figure><div class="bezel"><img src="../screens/r-sounds2.png" width="960" height="256" alt="MPC60 screen: Bend: and Rate: on SOUNDS, 2" loading="lazy"></div><figcaption>Bend: and Rate: on SOUNDS, 2</figcaption></figure></div>
+</section>
+<section class="sec" id="playstart">
+  <div>
+    <h3>PLAY START while playing</h3>
+    <span class="where">PLAY START, during playback</span>
+    <p>While a sequence plays, PLAY START sends it straight back to bar 1 with no stop in between. It works from the main screen and from the Grid. In Overdub or Record, PLAY START behaves exactly as on stock 3.15.</p>
+    <table class="keys"><tbody><tr><td>PLAY START (playing)</td><td>Jump back to bar 1 at once.</td></tr><tr><td>PLAY START (Overdub, Record)</td><td>Unchanged from 3.15.</td></tr></tbody></table>
+    
+  </div>
+  <div class="shots"><figure><div class="bezel"><img src="../screens/r-gridplay.png" width="960" height="256" alt="MPC60 screen: Back to bar 1, from the grid too" loading="lazy"></div><figcaption>Back to bar 1, from the grid too</figcaption></figure></div>
+</section>
+<section class="sec" id="merge">
+  <div>
+    <h3>Merge tracks</h3>
+    <span class="where">SEQ EDIT, 0, F2</span>
+    <p>From the Explode page, F2 opens Merge. Pick Into (the track that receives the notes), then From and Thru (the range of tracks to gather). The pad notes of those tracks are moved into the Into track. MIDI tracks are never touched.</p>
+    <table class="keys"><tbody><tr><td>SEQ EDIT, 0, F2</td><td>Open Merge.</td></tr><tr><td>Cursor, wheel</td><td>Into track, From track, Thru track.</td></tr><tr><td>F1 Do it</td><td>Move the notes.</td></tr><tr><td>F4 Back</td><td>Back.</td></tr></tbody></table>
+    <ul><li>Drum tracks only: MIDI tracks are not touched.</li><li>Handy after Explode: edit pad by pad, then merge back.</li></ul>
+  </div>
+  <div class="shots"><figure><div class="bezel"><img src="../screens/r-merge.png" width="960" height="256" alt="MPC60 screen: Merge Tracks" loading="lazy"></div><figcaption>Merge Tracks</figcaption></figure></div>
+</section>
+<section class="sec" id="saveall">
+  <div>
+    <h3>Save and load everything</h3>
+    <span class="where">DISK, 0 and .</span>
+    <p>In the Disk menu, 0 saves all sequences (.ALL), then all programs and sounds (.APS), under one name. The period key loads both back. No more saving and loading a session in two steps.</p>
+    <table class="keys"><tbody><tr><td>DISK, 0</td><td>Save everything: .ALL then .APS.</td></tr><tr><td>DISK, . (period)</td><td>Load everything: .ALL and .APS.</td></tr></tbody></table>
+    <ul><li>Check the free space on the disk first: sounds take room.</li></ul>
+  </div>
+  <div class="shots"><figure><div class="bezel"><img src="../screens/r-disk.png" width="960" height="256" alt="MPC60 screen: 0.Save everything, .Load everything" loading="lazy"></div><figcaption>0.Save everything, .Load everything</figcaption></figure></div>
+</section>
+<section class="sec" id="padcurve">
+  <div>
+    <h3>Pad Curve and HELP page</h3>
+    <span class="where">Main screen, HELP</span>
+    <p>HELP on the main screen shows the mod&#x27;s version and the sequence memory left. Pad Curve changes how the pads answer to how hard you hit them; Min. Velocity sets the softest note they can play. Pad hit in shows the last hit, to set them by feel.</p>
+    <table class="keys"><tbody><tr><td>Main screen, HELP</td><td>Open the page.</td></tr><tr><td>Cursor, wheel</td><td>Pad Curve, Min. Velocity.</td></tr><tr><td>F4 Back</td><td>Back.</td></tr></tbody></table>
+    
+  </div>
+  <div class="shots"><figure><div class="bezel"><img src="../screens/r-help.png" width="960" height="256" alt="MPC60 screen: HELP: version, memory, Pad Curve" loading="lazy"></div><figcaption>HELP: version, memory, Pad Curve</figcaption></figure></div>
+</section>
+<section class="sec" id="trouble"><div>
+<h3>Troubleshooting</h3>
+<table class="keys"><tbody>
+<tr><td>Stock screen at start-up</td><td>The disk wasn't read. Check the Gotek's image, or that the floppy was written as a raw image.</td></tr>
+<tr><td>It freezes after loading</td><td>Power off, take the disk out, and tell us how long you waited.</td></tr>
+<tr><td>F2 does Solo</td><td>The mod isn't loaded: check the title on Play/Record.</td></tr>
+<tr><td>A pad isn't cut off</td><td>Both pads need the same MutGrp: on SOUNDS, 2.</td></tr>
+<tr><td>A wave is flat</td><td>A sound is still playing. Stop the sequence for a moment and it fills in.</td></tr>
+<tr><td>Lazy chop cuts in the wrong place</td><td>Set the first pad's Tune to 0, and adjust Ofs: by ear.</td></tr>
+</tbody></table>
+<p>If anything goes wrong, power off, take the disk out and switch on: the MPC60 is stock. Your disks only change when you save to them.</p>
+</div><div></div></section>
+</div></section>
+<footer class="band foot" id="contact"><div class="wrap">
+  <div>
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:mpc60xl.12solo@gmail.com">mpc60xl.12solo@gmail.com</a></p>
+    <p class="links"><a href="https://www.instagram.com/12solo_69">Instagram</a> · <a href="https://12solo.bandcamp.com/">Bandcamp</a> · <a href="https://www.youtube.com/@12solo_69">YouTube</a></p>
+  </div>
+  <p class="legal">MPC60XL is an unofficial, non-commercial modification by 12solo. Not made by or affiliated with Akai or inMusic; MPC is a trademark of its owner. OS 3.15 is a separate OS from Vimana. Use at your own risk.</p>
+</div></footer>
+</body>
+</html>
