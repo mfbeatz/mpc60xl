@@ -8,6 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<script data-goatcounter="https://mpc60xl.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
 <body>
 <header class="top"><div class="wrap"><a class="logo" href="">MPC60<b>XL</b></a><nav><a href="#features">Features</a><a href="manual/">Manual</a><a href="cheat/">Cheat sheet</a><a href="#install">Install</a><a href="#studio">Studio</a><a href="#support">Support</a></nav></div></header>
@@ -15,7 +16,7 @@
   <div>
     <h1>MPC60XL<span>A free OS mod for the Akai MPC60</span></h1>
     <p class="lead">The MPC60 you know, same sound, same solid sequencer, with a step grid, Explode tracks, pad offset, pitch bend, a real filter and fast chopping. It loads from floppy or Gotek and leaves your machine untouched.</p>
-    <div class="ctas"><a class="btn" href="#install">Download</a><a class="btn alt" href="#features">All 30 features</a><a class="btn" style="background:#d42a1e;border-color:#d42a1e" href="https://paypal.me/mfbeatz">Donate</a></div>
+    <div class="ctas"><a class="btn" href="#install">Download</a><a class="btn alt" href="#features">All 30 features</a><a class="btn" style="background:#d42a1e;border-color:#d42a1e" href="https://paypal.me/mfbeatz">Donate</a><a class="btn alt" href="#updates">Get updates</a></div>
     <p class="note">Runs on OS 3.15 · By 12solo · Free, donations welcome</p>
   </div>
   <div class="unit"><div class="bezel"><img src="screens/r-gridplay.png" width="960" height="256" alt="MPC60 screen: Grid edit while playing" loading="lazy"></div>
@@ -81,7 +82,13 @@
       <tr><td>Price</td><td>Free</td></tr>
     </table>
     <div class="ctas" style="margin-top:0"><a class="btn" href="https://github.com/mfbeatz/mpc60xl/releases/latest/download/MPC60XL.img">Download MPC60XL 1.0</a><a class="btn alt" href="manual/">Manual</a></div>
-    <p class="note">Download links are placeholders until the release is uploaded. Sequence memory is a little smaller while the mod is loaded. Back up your disks before trying any OS mod.</p>
+    <form class="signup" id="updates" action="https://app.kit.com/forms/10303700/subscriptions" method="post" target="_blank">
+      <h3>Get notified of updates</h3>
+      <p class="note">New versions and fixes of MPC60XL and the Studio, nothing else. Free, unsubscribe anytime.</p>
+      <div class="row"><label for="su-email" class="sr">Email</label><input id="su-email" name="email_address" type="email" required placeholder="your@email.com" autocomplete="email"><button class="btn" type="submit">Notify me</button></div>
+      <label class="ok"><input type="checkbox" required> I agree to receive MPC60XL update emails from 12solo.</label>
+    </form>
+    <p class="note">Sequence memory is a little smaller while the mod is loaded. Back up your disks before trying any OS mod.</p>
   </div>
 </div></section>
 <section class="band studio two" id="studio"><div class="wrap">
@@ -91,6 +98,7 @@
     <div class="ctas"><a class="btn" href="https://github.com/mfbeatz/mpc60xl/releases/latest/download/MPC60-Studio.zip">Download Studio for Windows</a></div>
     <p class="note">A zip: unzip it anywhere and run studio-mpc60.bat.</p>
     <div class="req"><b>What you need</b>
+      <p><b>Windows</b> and <b>Python 3</b>, free from python.org (tick "Add python.exe to PATH" when installing). On first start the Studio installs what else it needs.</p>
       <p>A <b>ZuluSCSI</b> on the MPC60's SCSI port. The Studio works on the disk image file the ZuluSCSI keeps on its SD card (for example HD0.ISO, partitions A to Z), formatted by the MPC60 itself. Tested with the <b>ZuluSCSI Pico DB25</b>, which plugs straight into the MPC60's DB25 port. Other ZuluSCSI models that use image files on the SD card work the same way.</p>
       <p>A SCSI2SD writes the SD card directly, with no image file, so the Studio can't open it. Floppy images (.img) for a Gotek work too.</p></div>
   </div>
@@ -123,6 +131,7 @@
   <div>
     <h2>Contact</h2>
     <p>Email: <a href="mailto:mpc60xl.12solo@gmail.com">mpc60xl.12solo@gmail.com</a></p>
+    <p><a class="btn" style="background:#b9c64a;border-color:#b9c64a;color:#1f2a0c;margin-top:8px" href="#updates">Get update emails</a></p>
     <p class="links"><a href="https://www.instagram.com/12solo_69">Instagram</a> · <a href="https://12solo.bandcamp.com/">Bandcamp</a> · <a href="https://www.youtube.com/@12solo_69">YouTube</a></p>
   </div>
   <p class="legal">MPC60XL is an unofficial, non-commercial modification by 12solo. Not made by or affiliated with Akai or inMusic; MPC is a trademark of its owner. OS 3.15 is a separate OS from Vimana. Use at your own risk.</p>
