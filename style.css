@@ -59,6 +59,13 @@ ol.steps{list-style:none;padding:0;margin:0;counter-reset:s}
 .steps li{counter-increment:s;display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;padding:16px 0;border-top:1px solid var(--line)}
 .steps li::before{content:counter(s);width:36px;height:36px;border-radius:50%;background:var(--red);color:#fff;font-weight:800;display:grid;place-items:center}
 .steps b{display:block}
+.modal{border:0;border-radius:14px;padding:30px 28px 26px;width:min(460px,calc(100% - 32px));background:var(--panel);color:var(--ink);box-shadow:0 30px 80px rgba(0,0,0,.45)}
+.modal::backdrop{background:rgba(10,10,10,.6)}
+.modal .x{position:absolute;top:10px;right:12px;width:44px;height:44px;border:0;background:none;font-size:30px;line-height:1;color:var(--soft);cursor:pointer}
+.signup{display:grid;gap:12px}.signup h3,.done h3{margin:0 0 2px;padding-right:30px}.signup .btn,.done .btn{justify-self:start;cursor:pointer}
+.signup input[type=email]{min-height:48px;font:16px Archivo,sans-serif;padding:0 14px;border-radius:6px;border:2px solid var(--trim);background:var(--bg);color:var(--ink)}
+.signup .row{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0 8px}.signup input[type=email]{flex:1 1 220px;min-height:48px;font:16px Archivo,sans-serif;padding:0 14px;border-radius:6px;border:2px solid var(--trim);background:var(--bg);color:var(--ink)}
+.signup .ok{display:flex;gap:8px;align-items:flex-start;font-size:14px;color:var(--soft)}.signup .ok input{margin-top:3px}.sr{position:absolute;left:-9999px}
 .faq{margin:10px 0 0}.faq dt{font-weight:700;margin-top:12px}.faq dd{margin:2px 0 0;color:var(--soft)}
 .box{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:24px;align-self:start}
 .box table{width:100%;border-collapse:collapse;margin:14px 0 20px;font-size:15px}

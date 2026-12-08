@@ -333,10 +333,29 @@
   <div>
     <h2>Contact</h2>
     <p>Email: <a href="mailto:mpc60xl.12solo@gmail.com">mpc60xl.12solo@gmail.com</a></p>
-    <p><a class="btn" style="background:#b9c64a;border-color:#b9c64a;color:#1f2a0c;margin-top:8px" href="../#updates">Get update emails</a></p>
+    <p><a class="btn" style="background:#b9c64a;border-color:#b9c64a;color:#1f2a0c;margin-top:8px" href="#" data-updates>Get update emails</a></p>
     <p class="links"><a href="https://www.instagram.com/12solo_69">Instagram</a> · <a href="https://12solo.bandcamp.com/">Bandcamp</a> · <a href="https://www.youtube.com/@12solo_69">YouTube</a></p>
   </div>
   <p class="legal">MPC60XL is an unofficial, non-commercial modification by 12solo. Not made by or affiliated with Akai or inMusic; MPC is a trademark of its owner. OS 3.15 is a separate OS from Vimana. Use at your own risk.</p>
 </div></footer>
+<dialog class="modal" id="updates-modal" aria-labelledby="su-title">
+  <button class="x" type="button" data-close aria-label="Close">&times;</button>
+  <form class="signup" id="su-form" action="https://app.kit.com/forms/10303700/subscriptions" method="post" target="_blank">
+    <h3 id="su-title">Get notified of updates</h3>
+    <p class="note">New versions and fixes of MPC60XL and MPC60 Studio, nothing else. Free, unsubscribe anytime.</p>
+    <label for="su-email" class="sr">Email</label>
+    <input id="su-email" name="email_address" type="email" required placeholder="your@email.com" autocomplete="email">
+    <label class="ok"><input type="checkbox" required> I agree to receive MPC60XL update emails from 12solo.</label>
+    <button class="btn" type="submit">Notify me</button>
+  </form>
+  <div class="done" hidden><h3>Almost done!</h3><p class="note">Check your inbox (and spam folder) and click the confirmation link.</p><button class="btn" type="button" data-close>Close</button></div>
+</dialog>
+<script>{
+const d=document.getElementById('updates-modal');
+document.querySelectorAll('[data-updates]').forEach(b=>b.addEventListener('click',e=>{e.preventDefault();d.querySelector('.signup').hidden=false;d.querySelector('.done').hidden=true;d.showModal();d.querySelector('#su-email').focus();}));
+d.querySelectorAll('[data-close]').forEach(b=>b.addEventListener('click',()=>d.close()));
+d.addEventListener('click',e=>{if(e.target===d)d.close();});
+d.querySelector('#su-form').addEventListener('submit',()=>setTimeout(()=>{d.querySelector('.signup').hidden=true;d.querySelector('.done').hidden=false;},50));
+}</script>
 </body>
 </html>

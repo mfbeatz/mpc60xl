@@ -16,7 +16,7 @@
   <div>
     <h1>MPC60XL<span>A free OS mod for the Akai MPC60</span></h1>
     <p class="lead">The MPC60 you know, same sound, same solid sequencer, with a step grid, Explode tracks, pad offset, pitch bend, a real filter and fast chopping. It loads from floppy or Gotek and leaves your machine untouched.</p>
-    <div class="ctas"><a class="btn" href="#install">Download</a><a class="btn alt" href="#features">All 30 features</a><a class="btn" style="background:#d42a1e;border-color:#d42a1e" href="https://paypal.me/mfbeatz">Donate</a><a class="btn alt" href="#updates">Get updates</a></div>
+    <div class="ctas"><a class="btn" href="#install">Download</a><a class="btn alt" href="#features">All 30 features</a><a class="btn" style="background:#d42a1e;border-color:#d42a1e" href="https://paypal.me/mfbeatz">Donate</a><a class="btn alt" href="#" data-updates>Get updates</a></div>
     <p class="note">Runs on OS 3.15 · By 12solo · Free, donations welcome</p>
   </div>
   <div class="unit"><div class="bezel"><img src="screens/r-gridplay.png" width="960" height="256" alt="MPC60 screen: Grid edit while playing" loading="lazy"></div>
@@ -82,12 +82,7 @@
       <tr><td>Price</td><td>Free</td></tr>
     </table>
     <div class="ctas" style="margin-top:0"><a class="btn" href="https://github.com/mfbeatz/mpc60xl/releases/latest/download/MPC60XL.img">Download MPC60XL 1.0</a><a class="btn alt" href="manual/">Manual</a></div>
-    <form class="signup" id="updates" action="https://app.kit.com/forms/10303700/subscriptions" method="post" target="_blank">
-      <h3>Get notified of updates</h3>
-      <p class="note">New versions and fixes of MPC60XL and the Studio, nothing else. Free, unsubscribe anytime.</p>
-      <div class="row"><label for="su-email" class="sr">Email</label><input id="su-email" name="email_address" type="email" required placeholder="your@email.com" autocomplete="email"><button class="btn" type="submit">Notify me</button></div>
-      <label class="ok"><input type="checkbox" required> I agree to receive MPC60XL update emails from 12solo.</label>
-    </form>
+    <p style="margin:0 0 14px"><a class="btn alt" href="#" data-updates>Get notified of updates</a></p>
     <p class="note">Sequence memory is a little smaller while the mod is loaded. Back up your disks before trying any OS mod.</p>
   </div>
 </div></section>
@@ -131,10 +126,29 @@
   <div>
     <h2>Contact</h2>
     <p>Email: <a href="mailto:mpc60xl.12solo@gmail.com">mpc60xl.12solo@gmail.com</a></p>
-    <p><a class="btn" style="background:#b9c64a;border-color:#b9c64a;color:#1f2a0c;margin-top:8px" href="#updates">Get update emails</a></p>
+    <p><a class="btn" style="background:#b9c64a;border-color:#b9c64a;color:#1f2a0c;margin-top:8px" href="#" data-updates>Get update emails</a></p>
     <p class="links"><a href="https://www.instagram.com/12solo_69">Instagram</a> · <a href="https://12solo.bandcamp.com/">Bandcamp</a> · <a href="https://www.youtube.com/@12solo_69">YouTube</a></p>
   </div>
   <p class="legal">MPC60XL is an unofficial, non-commercial modification by 12solo. Not made by or affiliated with Akai or inMusic; MPC is a trademark of its owner. OS 3.15 is a separate OS from Vimana. Use at your own risk.</p>
 </div></footer>
+<dialog class="modal" id="updates-modal" aria-labelledby="su-title">
+  <button class="x" type="button" data-close aria-label="Close">&times;</button>
+  <form class="signup" id="su-form" action="https://app.kit.com/forms/10303700/subscriptions" method="post" target="_blank">
+    <h3 id="su-title">Get notified of updates</h3>
+    <p class="note">New versions and fixes of MPC60XL and MPC60 Studio, nothing else. Free, unsubscribe anytime.</p>
+    <label for="su-email" class="sr">Email</label>
+    <input id="su-email" name="email_address" type="email" required placeholder="your@email.com" autocomplete="email">
+    <label class="ok"><input type="checkbox" required> I agree to receive MPC60XL update emails from 12solo.</label>
+    <button class="btn" type="submit">Notify me</button>
+  </form>
+  <div class="done" hidden><h3>Almost done!</h3><p class="note">Check your inbox (and spam folder) and click the confirmation link.</p><button class="btn" type="button" data-close>Close</button></div>
+</dialog>
+<script>{
+const d=document.getElementById('updates-modal');
+document.querySelectorAll('[data-updates]').forEach(b=>b.addEventListener('click',e=>{e.preventDefault();d.querySelector('.signup').hidden=false;d.querySelector('.done').hidden=true;d.showModal();d.querySelector('#su-email').focus();}));
+d.querySelectorAll('[data-close]').forEach(b=>b.addEventListener('click',()=>d.close()));
+d.addEventListener('click',e=>{if(e.target===d)d.close();});
+d.querySelector('#su-form').addEventListener('submit',()=>setTimeout(()=>{d.querySelector('.signup').hidden=true;d.querySelector('.done').hidden=false;},50));
+}</script>
 </body>
 </html>
