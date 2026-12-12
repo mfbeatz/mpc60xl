@@ -1,0 +1,29 @@
+MPC60XL and MPC60 Studio - License
+Copyright (c) 2026 12solo. All rights reserved.
+
+MPC60XL (the OS mod) and MPC60 Studio (the PC editor) are free for
+personal use: you may use them on your own MPC60 and your own computer.
+
+Without written permission from 12solo, you may NOT:
+- sell them, or include them in anything that is sold or rented
+  (Gotek drives, USB sticks, floppies, SD cards, EPROMs, machines
+  sold "with MPC60XL", bundles, sample packs, etc.);
+- re-upload or share the files on other sites, stores or groups.
+  Share a link to the official site instead;
+- modify them and distribute the modified version, or present them
+  as your own work.
+
+Official source: https://mfbeatz.github.io/mpc60xl/
+If someone sold you MPC60XL or MPC60 Studio, it wasn't me.
+Please report it: mpc60xl.12solo@gmail.com
+
+NO WARRANTY
+Provided "as is", without warranty of any kind. Use at your own risk
+and back up your disks and SD cards first. 12solo is not liable for
+any data loss, damage or hardware failure.
+
+TRADEMARKS AND CREDITS
+MPC60XL is an unofficial modification of OS 3.15 for the Akai MPC60.
+Not made by, endorsed by or affiliated with Akai Professional or
+inMusic. MPC and Akai are trademarks of their owners. OS 3.15 is a
+separate OS from Vimana. MPC60XL builds on the original mod by Spod.

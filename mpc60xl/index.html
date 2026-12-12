@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MPC60XL – Features &amp; install</title>
+<meta name="description" content="MPC60XL: a free OS mod for the Akai MPC60. Grid edit, Explode tracks, pad offset, pitch bend, S950 filter, chop, Perform page and more.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+<script data-goatcounter="https://mpc60xl.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="logo" href="../">MPC60<b>XL</b></a><nav><a href="../mpc60xl/" aria-current=page>MPC60XL</a><a href="../studio/">Studio</a><a href="../manual/">Manual</a><a href="../cheat/">Cheat sheet</a><a href="../mpc60xl/#support">Donate</a></nav></div></header>
+<section class="band hero"><div class="wrap">
+  <div>
+    <h1>MPC60XL<span>A free OS mod for the Akai MPC60</span></h1>
+    <p class="lead">The MPC60 you know, same sound, same solid sequencer, with a step grid, Explode tracks, pad offset, pitch bend, a real filter and fast chopping. It loads from floppy or Gotek and leaves your machine untouched.</p>
+    <div class="ctas"><a class="btn" href="https://github.com/mfbeatz/mpc60xl/releases/latest/download/MPC60XL.img">Download</a><a class="btn alt" href="#install">Install</a><a class="btn alt" href="#" data-updates>Get updates</a></div>
+    <p class="note">Runs on OS 3.15 · By 12solo · Free, donations welcome</p>
+  </div>
+  <div class="unit"><div class="bezel"><img src="../screens/r-gridplay.png" width="960" height="256" alt="MPC60 screen: Grid edit while playing" loading="lazy"></div>
+    <div class="row"><span class="brand">MPC60<i>XL</i></span><span>Grid edit, playing</span></div></div>
+</div></section>
+<section class="band feat" id="features"><div class="wrap">
+<h2>All 30 features, on the MPC60 screen</h2>
+<p class="lead">Every one was tested on a real MPC60; anything that risked the sequencer was cut.</p>
+<div class="cards">
+<article class="card"><div class="bezel"><img src="../screens/r-perform.png" width="960" height="256" alt="MPC60 screen: The Perform page" loading="lazy"></div><h4>Perform page</h4><p>Switch tracks on and off, or solo them, straight from the pads while the sequence plays.</p><span class="key">Play/Record, F2</span><a class="more" href="../manual/#perform">How it works</a></article>
+<article class="card"><div class="bezel"><img src="../screens/r-main.png" width="960" height="256" alt="MPC60 screen: The main screen, Play/Record" loading="lazy"></div><h4>Queue the next sequence</h4><p>Turn the wheel during playback to pick the sequence that starts when this one ends.</p><span class="key">Perform page, data wheel while playing</span><a class="more" href="../manual/#next">How it works</a></article>
+<article class="card"><div class="bezel"><img src="../screens/env-groups.png" width="960" height="256" alt="MPC60 screen: A01 in mute group MG1" loading="lazy"></div><h4>Mute groups</h4><p>Pads in the same group cut each other off: open and closed hats, choked cymbals, one-at-a-time stabs.</p><span class="key">SOUNDS, 2, MutGrp:</span><a class="more" href="../manual/#mutegroups">How it works</a></article>
+<article class="card"><div class="bezel"><img src="../screens/poly-synth.png" width="960" height="256" alt="MPC60 screen: Poly:SYNTH" loading="lazy"></div><h4>Poly SYNTH</h4><p>A legato mono mode for bass lines in 16 Levels: roll from pad to pad without gaps.</p><span class="key">SOUNDS, 2, Poly:</span><a class="more" href="../manual/#polysynth">How it works</a></article>
+<article class="card"><div class="bezel"><img src="../screens/r-groups.png" width="960" height="256" alt="MPC60 screen: Control groups CG1 to CG4" loading="lazy"></div><h4>Control groups</h4><p>Move the tune, level and decay of a whole group of pads at once.</p><span class="key">SOUNDS, 0 (Groups)</span><a class="more" href="../manual/#ctlgroups">How it works</a></article>
+<article class="card"><div class="bezel"><img src="../screens/r-padassign.png" width="960" height="256" alt="MPC60 screen: The bank&#x27;s sounds, A01 picked" loading="lazy"></div><h4>Pad Assign</h4><p>Every pad&#x27;s sound on one page, laid out like the pads. Change sounds with the wheel, set levels, swap pads.</p><span class="key">SOUNDS, 1, F2</span><a class="more" href="../manual/#padassign">How it works</a></article>
+<article class="card"><div class="bezel"><img src="../screens/r-wave.png" width="960" height="256" alt="MPC60 screen: A hi-hat, the whole sound" loading="lazy"></div><h4>Wave view</h4><p>A picture of the whole sound, right on the MPC60 screen.</p><span class="key">SOUNDS, 6, HELP</span><a class="more" href="../manual/#wave">How it works</a></article>
+<article class="card"><div class="bezel"><img src="../screens/r-wave.png" width="960" height="256" alt="MPC60 screen: Soft st and Soft end under the wave" loading="lazy"></div><h4>Trim start and end</h4><p>Move Soft st and Soft end while you see the wave. Nothing is cut from the sound.</p><span class="key">Wave view, &lt; &gt; and wheel</span><a class="more" href="../manual/#trim">How it works</a></article>
+<article class="card"><div class="bezel"><img src="../screens/r-chop.png" width="960" height="256" alt="MPC60 screen: The chop menu" loading="lazy"></div><h4>Lazy chop</h4><p>Tap pads along with a break as it plays: each tap starts a new slice on that pad.</p><span class="key">Wave view, F3 Chop, F1 Lazy</span><a class="more" href="../manual/#lazy">How it works</a></article>
+<article class="card"><div class="bezel"><img src="../screens/chop-done.png" width="960" height="256" alt="MPC60 screen: A new slice on its pad" loading="lazy"></div><h4>Chop tails and groups</h4><p>Slices ring on past the next cut, and can go straight into a mute group.</p><span class="key">At Do it, Tail: and Group:</span><a class="more" href="../manual/#chopgroup">How it works</a></article>
+<article class="card"><div class="bezel"><img src="../screens/r-sounds2.png" width="960" height="256" alt="MPC60 screen: SOUNDS, 2 with Tune, Bend and Rate" loading="lazy"></div><h4>Extended tuning</h4><p>Tune now goes from −480 to +240, for deep, pitched-down drums without resampling.</p><span class="key">SOUNDS, 2, Tune:</span><a class="more" href="../manual/#tune">How it works</a></article>
+<article class="card"><div class="bezel"><img src="../screens/r-filter.png" width="960" height="256" alt="MPC60 screen: The filter page" loading="lazy"></div><h4>S950-style filter</h4><p>A resonant low-pass with 12 or 24 dB slope, printed onto the sound.</p><span class="key">SOUNDS, 2, F2 Filter</span><a class="more" href="../manual/#filter">How it works</a></article>
+<article class="card"><div class="bezel"><img src="../screens/r-stretch.png" width="960" height="256" alt="MPC60 screen: The stretch page" loading="lazy"></div><h4>Stretch and pitch</h4><p>Change a sound&#x27;s length without changing its pitch, or its pitch without its length.</p><span class="key">SOUNDS, 2, F3 Stretch</span><a class="more" href="../manual/#stretch">How it works</a></article>
+<article class="card"><div class="bezel"><img src="../screens/r-preview.png" width="960" height="256" alt="MPC60 screen: BD_LXNN.SND, heard before loading" loading="lazy"></div><h4>Disk preview</h4><p>Hear sounds from SCSI or floppy before you load them: pick a file, tap a pad.</p><span class="key">DISK, 7, then a pad</span><a class="more" href="../manual/#diskpreview">How it works</a></article>
+<article class="card"><div class="bezel"><img src="../screens/r-trans.png" width="960" height="256" alt="MPC60 screen: Transient chop, sensitivity and zones" loading="lazy"></div><h4>Transient chop</h4><p>Slices land on every hit of a break automatically, with clean attacks.</p><span class="key">Wave view, F3 Chop, F2 Trans</span><a class="more" href="../manual/#transient">How it works</a></article>
+<article class="card"><div class="bezel"><img src="../screens/r-zoom.png" width="960" height="256" alt="MPC60 screen: Zoom x2 on Soft st" loading="lazy"></div><h4>Wave zoom</h4><p>Zoom from ×1 to ×64 on the point you&#x27;re moving, for exact trims.</p><span class="key">Wave view, F2 Zoom, then + −</span><a class="more" href="../manual/#zoom">How it works</a></article>
+<article class="card"><div class="bezel"><img src="../screens/r-wave.png" width="960" height="256" alt="MPC60 screen: Soft st on a zero crossing" loading="lazy"></div><h4>Zero-crossing snap</h4><p>Trim points jump from one zero crossing to the next, so cuts never click.</p><span class="key">Wave view, wheel</span><a class="more" href="../manual/#zero">How it works</a></article>
+<article class="card"><div class="bezel"><img src="../screens/r-main.png" width="960" height="256" alt="MPC60 screen: The main screen" loading="lazy"></div><h4>Double STOP</h4><p>Press STOP twice to cut long one-shots dead, even mid-sequence.</p><span class="key">STOP twice</span><a class="more" href="../manual/#stop">How it works</a></article>
+<article class="card"><div class="bezel"><img src="../screens/r-compress.png" width="960" height="256" alt="MPC60 screen: 27 kHz, 12 bits" loading="lazy"></div><h4>Compress (sample rate and bits)</h4><p>Lower the sample rate and bit depth for aliasing and grit, or to save memory.</p><span class="key">SOUNDS, 9, 3</span><a class="more" href="../manual/#compress">How it works</a></article>
+<article class="card"><div class="bezel"><img src="../screens/r-space.png" width="960" height="256" alt="MPC60 screen: TIME, 15 ms" loading="lazy"></div><h4>Spatializer</h4><p>Turn a mono sound into a wide stereo one, by a short delay or a slight detune.</p><span class="key">SOUNDS, 2, F4 Space</span><a class="more" href="../manual/#space">How it works</a></article>
+<article class="card"><div class="bezel"><img src="../screens/r-grid.png" width="960" height="256" alt="MPC60 screen: A beat in the grid" loading="lazy"></div><h4>Grid edit</h4><p>Your sequence as a step grid: tap pads to place notes, edit velocity, tune, decay, shift and swing per note.</p><span class="key">STEP EDIT, HELP</span><a class="more" href="../manual/#grid">How it works</a></article>
+<article class="card"><div class="bezel"><img src="../screens/r-edit.png" width="960" height="256" alt="MPC60 screen: 0.Explode in the Edit menu" loading="lazy"></div><h4>Explode tracks</h4><p>Record every pad on one track, then split each pad onto its own track, named after its sound.</p><span class="key">SEQ EDIT, 0</span><a class="more" href="../manual/#explode">How it works</a></article>
+<article class="card"><div class="bezel"><img src="../screens/r-mix.png" width="960" height="256" alt="MPC60 screen: The mix page" loading="lazy"></div><h4>Mix</h4><p>Merge two sounds into one, TX16W style: snare plus clap on a single pad.</p><span class="key">SOUNDS, 9, 4</span><a class="more" href="../manual/#mix">How it works</a></article>
+<article class="card"><div class="bezel"><img src="../screens/r-emphasis.png" width="960" height="256" alt="MPC60 screen: EMPH+ (brighter)" loading="lazy"></div><h4>Emphasis</h4><p>Brighten a sound, or undo it, as on the TX16W.</p><span class="key">SOUNDS, 9, 5</span><a class="more" href="../manual/#emphasis">How it works</a></article>
+<article class="card"><div class="bezel"><img src="../screens/r-offset.png" width="960" height="256" alt="MPC60 screen: Two simultaneous notes, each with its delay" loading="lazy"></div><h4>Pad offset</h4><p>Delay the sounds a pad plays alongside it, up to 250 ms: the clap just behind the snare.</p><span class="key">SOUNDS, 1, Mode:SIMULT</span><a class="more" href="../manual/#offset">How it works</a></article>
+<article class="card"><div class="bezel"><img src="../screens/r-sounds2.png" width="960" height="256" alt="MPC60 screen: Bend: and Rate: on SOUNDS, 2" loading="lazy"></div><h4>Pitch bend</h4><p>RX5-style bend: each hit starts off-pitch and slides to its tune. Live, no processing.</p><span class="key">SOUNDS, 2, Bend: and Rate:</span><a class="more" href="../manual/#bend">How it works</a></article>
+<article class="card"><div class="bezel"><img src="../screens/r-gridplay.png" width="960" height="256" alt="MPC60 screen: Back to bar 1, from the grid too" loading="lazy"></div><h4>PLAY START while playing</h4><p>Restart the sequence from bar 1 instantly, from the main screen or the Grid.</p><span class="key">PLAY START, during playback</span><a class="more" href="../manual/#playstart">How it works</a></article>
+<article class="card"><div class="bezel"><img src="../screens/r-merge.png" width="960" height="256" alt="MPC60 screen: Merge Tracks" loading="lazy"></div><h4>Merge tracks</h4><p>The reverse of Explode: gather the pad tracks you choose back onto one track.</p><span class="key">SEQ EDIT, 0, F2</span><a class="more" href="../manual/#merge">How it works</a></article>
+<article class="card"><div class="bezel"><img src="../screens/r-disk.png" width="960" height="256" alt="MPC60 screen: 0.Save everything, .Load everything" loading="lazy"></div><h4>Save and load everything</h4><p>One key saves your sequences and your programs with their sounds; one key loads them all back.</p><span class="key">DISK, 0 and .</span><a class="more" href="../manual/#saveall">How it works</a></article>
+<article class="card"><div class="bezel"><img src="../screens/r-help.png" width="960" height="256" alt="MPC60 screen: HELP: version, memory, Pad Curve" loading="lazy"></div><h4>Pad Curve and HELP page</h4><p>The version and free memory at a glance, plus the pads&#x27; velocity curve and minimum velocity.</p><span class="key">Main screen, HELP</span><a class="more" href="../manual/#padcurve">How it works</a></article>
+</div>
+</div></section>
+<section class="band two" id="install"><div class="wrap">
+  <div>
+    <h2>Install in three steps</h2>
+    <ol class="steps">
+      <li><div><b>Download MPC60XL.img</b>One 720 KB disk image.</div></li>
+      <li><div><b>Copy MPC60XL.img to your Gotek USB stick</b>FlashFloppy or HxC firmware, next to your other disks.</div></li>
+      <li><div><b>Select it and power on the MPC60</b>The mod loads at start-up. Your sequences, programs and sounds load as before.</div></li>
+    </ol>
+    <h3 style="margin-top:28px">FAQ</h3>
+    <dl class="faq">
+      <dt>Do I need to change any settings?</dt><dd>No config change needed, on the Gotek or on the MPC60.</dd>
+      <dt>Does it change my MPC60?</dt><dd>No. Nothing in the machine is written. Power on without the disk and it's stock 3.15 again.</dd>
+      <dt>No Gotek?</dt><dd>Write the image to a double-density floppy with a raw image writer (WinImage, RawWrite, dd). Copying the file onto a disk won't work.</dd>
+    </dl>
+  </div>
+  <div class="box">
+    <h3>Current release</h3>
+    <table>
+      <tr><td>Version</td><td>1.0</td></tr>
+      <tr><td>Machine</td><td>MPC60 with OS 3.15</td></tr>
+      <tr><td>Boot</td><td>Gotek or floppy</td></tr>
+      <tr><td>Price</td><td>Free</td></tr>
+    </table>
+    <div class="ctas" style="margin-top:0"><a class="btn" href="https://github.com/mfbeatz/mpc60xl/releases/latest/download/MPC60XL.img">Download MPC60XL 1.0</a><a class="btn alt" href="../manual/">Manual</a></div>
+    <p style="margin:0 0 14px"><a class="btn alt" href="#" data-updates>Get notified of updates</a></p>
+    <p class="note">Sequence memory is a little smaller while the mod is loaded. Back up your disks before trying any OS mod.</p>
+    <p class="note">Free for personal use. Don't sell it or re-upload it: link to this site instead. <a href="../legal/">License</a></p>
+  </div>
+</div></section>
+<section class="band two" id="support" style="background:var(--panel);border-top:1px solid var(--line)"><div class="wrap">
+  <div>
+    <h2>Free, and staying free</h2>
+    <p>MPC60XL costs nothing. If it changed the way you work on your 60 and you have the means, a donation pays for test hardware and keeps updates coming.</p>
+    <h3 style="margin-top:28px">Thank you</h3>
+    <p>To <b>Spod</b>, who started all of this. He wrote the first MPC60XL, built its base and its first features, and handed it over. Without him there would be no mod.</p>
+  </div>
+  <div>
+    <div class="give">
+      <a class="pp" href="https://paypal.me/mfbeatz">Donate with PayPal <span>any amount</span></a>
+    </div>
+    <p class="note" style="margin-top:14px">Found a bug? Say what you did, what you expected and what happened, ideally with your sequence file. Every report is read; replies can take a while.</p>
+  </div>
+</div></section>
+<footer class="band foot" id="contact"><div class="wrap">
+  <div>
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:mpc60xl.12solo@gmail.com">mpc60xl.12solo@gmail.com</a></p>
+    <p><a class="btn" style="background:#b9c64a;border-color:#b9c64a;color:#1f2a0c;margin-top:8px" href="#" data-updates>Get update emails</a></p>
+    <p class="links"><a href="https://www.instagram.com/12solo_69">Instagram</a> · <a href="https://12solo.bandcamp.com/">Bandcamp</a> · <a href="https://www.youtube.com/@12solo_69">YouTube</a></p>
+  </div>
+  <div class="legal"><p>&copy; 2026 12solo. MPC60XL and MPC60 Studio are free for personal use. Selling them, including them in anything sold, or re-uploading them elsewhere is not allowed. Download them only from this site.</p>
+  <p>Unofficial modification. Not made by or affiliated with Akai Professional or inMusic; MPC is a trademark of its owner. OS 3.15 is a separate OS from Vimana. Use at your own risk.</p>
+  <p class="links"><a href="../legal/">License, privacy &amp; legal notice</a></p></div>
+</div></footer>
+<dialog class="modal" id="updates-modal" aria-labelledby="su-title">
+  <button class="x" type="button" data-close aria-label="Close">&times;</button>
+  <form class="signup" id="su-form" action="https://app.kit.com/forms/10303700/subscriptions" method="post" target="_blank">
+    <h3 id="su-title">Get notified of updates</h3>
+    <p class="note">New versions and fixes of MPC60XL and MPC60 Studio, nothing else. Free, unsubscribe anytime.</p>
+    <label for="su-email" class="sr">Email</label>
+    <input id="su-email" name="email_address" type="email" required placeholder="your@email.com" autocomplete="email">
+    <label class="ok"><input type="checkbox" required> I agree to receive MPC60XL update emails from 12solo.</label>
+    <button class="btn" type="submit">Notify me</button>
+  </form>
+  <div class="done" hidden><h3>Almost done!</h3><p class="note">Check your inbox (and spam folder) and click the confirmation link.</p><button class="btn" type="button" data-close>Close</button></div>
+</dialog>
+<script>{
+const d=document.getElementById('updates-modal');
+document.querySelectorAll('[data-updates]').forEach(b=>b.addEventListener('click',e=>{e.preventDefault();d.querySelector('.signup').hidden=false;d.querySelector('.done').hidden=true;d.showModal();d.querySelector('#su-email').focus();}));
+d.querySelectorAll('[data-close]').forEach(b=>b.addEventListener('click',()=>d.close()));
+d.addEventListener('click',e=>{if(e.target===d)d.close();});
+d.querySelector('#su-form').addEventListener('submit',()=>setTimeout(()=>{d.querySelector('.signup').hidden=true;d.querySelector('.done').hidden=false;},50));
+}</script>
+</body>
+</html>
